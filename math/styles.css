@@ -311,3 +311,14 @@ body.is-parent .hud { visibility: hidden; }
 .mtable th { background: #eef3ff; color: #3d5afe; }
 .mtable td.sq { background: #fff3bf; }
 .parent { --c: #3d7bfd; }
+
+/* coins & bills */
+.coins { display: flex; flex-wrap: wrap; gap: 4px 6px; justify-content: center; align-items: center; max-width: 100%; }
+.coin { width: 58px; height: auto; flex: none; }
+.coin:has(text.svgs) { width: 66px; }
+.bill { width: 104px; height: auto; flex: none; }
+.coin-t { font: 800 15px "Baloo 2", "Nunito", sans-serif; fill: #2a2140; }
+.coin-t.sm { font-size: 12px; }
+.bill-t { font: 800 22px "Baloo 2", "Nunito", sans-serif; fill: #2b8a3e; }
+.learn .coins, .notes .coins { margin: 6px 0; }
+.pic-wrap .coins { width: 100%; }
