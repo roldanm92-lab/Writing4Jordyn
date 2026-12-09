@@ -1,4 +1,9 @@
-# ✏️ Jordyn's Writing Quest
+# ✏️ Jordyn's Writing Quest + 🧮 Math Quest
+
+**Writing:** https://roldanm92-lab.github.io/Writing4Jordyn/  
+**Math:** https://roldanm92-lab.github.io/Writing4Jordyn/math/ (see [`math/README.md`](math/README.md))
+
+Each site links to the other at the bottom of the page. Progress, PINs, and dashboards are separate.
 
 A kid-friendly practice site for Grade 4 writing. It has 47 lessons and 3 chapter challenges, in the same order as her paper workbook (Getting Started → Writing a Story → Writing to Inform → Writing an Opinion).
 

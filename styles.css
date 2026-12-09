@@ -43,7 +43,7 @@ a { color: inherit; }
 .pill { background: #fff; border: 2px solid var(--line); border-radius: 999px; padding: 2px 12px; font-weight: 800; }
 
 main { width: 100%; max-width: 860px; margin: 0 auto; padding: 18px 16px 40px; flex: 1; outline: none; }
-.foot { display: flex; justify-content: center; gap: 24px; padding: 18px 16px 28px; font-weight: 700; }
+.foot { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 22px; padding: 18px 16px 28px; font-weight: 700; }
 .foot a { text-decoration: none; color: var(--muted); }
 .foot a:hover { color: var(--ink); }
 
